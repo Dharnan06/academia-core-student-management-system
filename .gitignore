@@ -1,0 +1,22 @@
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Java / Maven
+target/
+*.jar
+*.war
+*.log
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+application-local.properties
+
+# Uploaded/demo images
+uploads/

@@ -1,0 +1,97 @@
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f1f5f9;
+}
+
+/* Sidebar Fixes */
+.sidebar {
+    width: 250px;
+    background-color: #1e293b; /* New Professional Dark Blue */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar-brand {
+    padding: 20px; /* Reduced padding for smaller size */
+    background-color: #0f172a;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-grow: 1;
+}
+
+.nav-item {
+    padding: 12px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+.nav-item.active {
+    background-color: #3b82f6; /* Accent Blue */
+    font-weight: 600;
+}
+
+.logout-btn {
+    margin-top: auto;
+    color: #ef4444 !important;
+}
+
+/* Main UI Cleanup */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+.profile-card-main {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.profile-header-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.profile-header-info img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #3b82f6;
+    object-fit: cover;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.full-span { grid-column: span 2; }
+
+.section-pill {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-weight: bold;
+}

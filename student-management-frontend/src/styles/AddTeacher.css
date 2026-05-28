@@ -1,0 +1,104 @@
+/* Container to match background of Student Page */
+.at-container {
+    padding: 50px 20px;
+    background-color: #f8f9fa; /* Light grey background */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+/* The White Card */
+.at-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px; /* Softer corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Soft student-style shadow */
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Header with that specific Blue Line */
+.at-card h2 {
+    text-align: center;
+    color: #2c3e50; /* Darker blue-grey */
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #3498db; /* The blue underline */
+    padding-bottom: 15px;
+}
+
+/* Grid Layout */
+.at-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Grouping labels and inputs */
+.at-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.at-group label {
+    font-weight: 600; /* Bold labels like Student form */
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+/* Inputs styling to match Student form exactly */
+.at-input, .at-select, .at-textarea {
+    padding: 12px 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.at-input:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+/* Spanning full width for Address, Multi-select, and Button */
+.at-full-width {
+    grid-column: span 2;
+}
+
+/* Specific styling for Multi-select box */
+.at-multi-select {
+    height: 120px;
+    padding: 10px;
+}
+
+/* Profile Photo Section */
+.at-upload-box {
+    grid-column: span 2;
+    background: #f1f3f5;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* Submit Button to match the Student form's Blue */
+.at-submit-btn {
+    grid-column: span 2;
+    background-color: #2980b9;
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 15px;
+}
+
+.at-submit-btn:hover {
+    background-color: #21618c;
+}
